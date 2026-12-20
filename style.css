@@ -1,0 +1,44 @@
+:root{--ink:#16302a;--paper:#f7f6f2;--alt:#e6ede9;--gold:#f2b134;--text:#1d2623;--pad:1.25rem}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,"Times New Roman",serif;line-height:1.6;color:var(--text);background:var(--paper);overflow-wrap:break-word}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.bar{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;align-items:center;justify-content:space-between;padding:1rem var(--pad);background:var(--ink);color:#fff}
+.brand{font-size:1.25rem;font-weight:bold;text-decoration:none}
+.bar nav{display:flex;flex-wrap:wrap;gap:1rem;font-family:system-ui,sans-serif;font-size:.95rem}
+.bar nav a{text-decoration:none}
+.bar nav a:hover{text-decoration:underline}
+
+.hero{display:grid;gap:1.5rem;padding:2rem var(--pad);background:var(--ink);color:#fff}
+.hero h1{font-size:clamp(1.9rem,6vw,3.2rem);line-height:1.15;margin:0 0 1rem}
+.hero p{margin:0 0 1.5rem;max-width:34rem}
+.hero img{border-radius:8px;width:100%}
+.btn{display:inline-block;padding:.8rem 1.4rem;background:var(--gold);color:var(--ink);font:bold 1rem system-ui,sans-serif;text-decoration:none;border-radius:6px}
+.btn:hover{filter:brightness(1.08)}
+
+.section{padding:2.5rem var(--pad);max-width:64rem;margin:0 auto}
+.section.alt{max-width:none;background:var(--alt)}
+.section.alt>*{max-width:64rem;margin-left:auto;margin-right:auto}
+h2{font-size:1.7rem;margin:0 0 1.25rem}
+h3{margin:0 0 .4rem;font-size:1.2rem}
+.grid{display:grid;gap:1rem}
+.grid article{background:#fff;border:1px solid #d5dbd7;border-radius:8px;padding:1.25rem}
+.grid p{margin:0 0 .75rem}
+.price{font:bold 1rem system-ui,sans-serif;color:var(--ink)}
+.steps{padding-left:1.25rem;margin:0}
+.steps li{margin-bottom:.9rem}
+
+footer{padding:1.5rem var(--pad);background:var(--ink);color:#cfd9d4;font:.85rem system-ui,sans-serif}
+footer p{margin:0;max-width:64rem;margin-inline:auto}
+
+/* Desktop layout */
+@media (min-width:768px){
+  :root{--pad:2.5rem}
+  .hero{grid-template-columns:1.1fr 1fr;align-items:center;padding:4rem var(--pad);column-gap:3rem}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .section{padding:4rem var(--pad)}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
